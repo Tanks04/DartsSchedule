@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-24T15:55:42.221Z",
+  "generatedAt": "2026-11-30T16:58:40.720Z",
   "sources": [
     {
       "name": "HPS",
@@ -217,9 +217,9 @@
       "organizer": "HPS",
       "discipline": "classic",
       "category": "Svi",
-      "venueName": "Sportska dvorana OŠ Kraljice Jelene",
-      "address": "Put Mira 3, Solin",
-      "city": "Solin",
+      "venueName": "Sportska dvorana Primorski Dolac",
+      "address": "Bakovici 169, Primorski Dolac",
+      "city": "Primorski Dolac",
       "sourceUrl": "https://hps-dart.hr/raspored-natjecanja-20262027",
       "note": ""
     },
