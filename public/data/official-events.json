@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:59:26.064Z",
+  "generatedAt": "2026-12-25T12:16:55.473Z",
   "sources": [
     {
       "name": "HPS",
@@ -8,8 +8,9 @@
     },
     {
       "name": "PSGZ",
-      "ok": true,
-      "count": 24
+      "ok": false,
+      "count": 24,
+      "error": "fetch failed"
     }
   ],
   "events": [
